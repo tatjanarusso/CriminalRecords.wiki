@@ -1,3 +1,4 @@
 Inhalt
 
-[Link Text](WikiPage)
+[Java FX](WikiPage)
+[Notes](WikiPage)
