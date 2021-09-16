@@ -1,4 +1,8 @@
 Inhalt
 
-[Java FX](WikiPage)
-[Notes](WikiPage)
+  
+* [Notes](WikiPage) 
+* [Diagrams](WikiPage)  
+* [Java FX](WikiPage)
+* [DB](WikiPage)
+
