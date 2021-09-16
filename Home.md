@@ -3,6 +3,6 @@ Inhalt
   
 * [Notes](Notes) 
 * [Diagrams](Diagrams)  
-* [Java FX](Java FX)
+* [JavaFX](JavaFX)
 * [DB](DB)
 
