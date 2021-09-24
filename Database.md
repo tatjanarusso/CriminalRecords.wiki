@@ -1,4 +1,6 @@
 # Table of contents
+[About](About)
+[What is a Database](What is a Database)
 
 # About
 In this Chapter of the Wiki we will guide you throug all the Steps nessesary to create 
