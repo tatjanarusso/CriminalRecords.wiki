@@ -1,7 +1,3 @@
-# Table of contents
-[About](About)
-[What is a Database](What is a Database)
-
 # About
 In this Chapter of the Wiki we will guide you throug all the Steps nessesary to create 
 a Database and give you insight on how we planed the Database and wrote all the Data to later be able to
